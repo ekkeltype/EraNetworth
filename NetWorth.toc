@@ -1,0 +1,15 @@
+## Interface: 11508, 11509
+## Title: NetWorth
+## Notes: Shows your current net worth from the value of items in your bags (via Auctionator).
+## Author: denplettfrie
+## Version: 1.0.0
+## SavedVariables: NetWorthDB
+## OptionalDeps: Auctionator
+## IconTexture: Interface\Icons\INV_Misc_Coin_01
+
+Core.lua
+Scan.lua
+Pricing.lua
+UI.lua
+Export.lua
+Options.lua
